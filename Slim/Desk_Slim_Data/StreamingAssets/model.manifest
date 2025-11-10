@@ -1,0 +1,38 @@
+ManifestFileVersion: 0
+CRC: 3236243441
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: e8c2d27286916aef2a86b1e6d2a44c1a
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 2de68312bacf0f469f5f1f0b16579a03
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: e8c2d27286916aef2a86b1e6d2a44c1a
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 212
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Resources/Prefabs/Slim.prefab
+Dependencies: []
